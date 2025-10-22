@@ -1,21 +1,180 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ContextAlert from '../components/ContextAlert.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <ContextAlert class="mb-8" />
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Social Dance Club - Dance Lessons & Events">
+    <section class="mb-16">
+        <h1 class="mb-6">Welcome to Our Social Dance Club</h1>
+        <p class="text-xl mb-6 text-gray-200">
+            Join us for an unforgettable journey into the world of social dancing. Whether you're a complete beginner or an experienced dancer, our community welcomes you with open arms.
+        </p>
+        <p class="text-lg text-gray-300">
+            Experience the joy of movement, connect with fellow dance enthusiasts, and discover the transformative power of dance in a friendly, supportive environment.
+        </p>
+    </section>
+
+    <section class="mb-16">
+        <h2 class="mb-8">Dance Lessons</h2>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">Salsa</h3>
+                <p class="text-gray-300 mb-4">
+                    Learn the passionate rhythms of salsa with our expert instructors. From basic steps to advanced turn patterns.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Mondays 7:00 PM</li>
+                    <li>• Intermediate: Wednesdays 7:30 PM</li>
+                    <li>• Advanced: Fridays 8:00 PM</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">Bachata</h3>
+                <p class="text-gray-300 mb-4">
+                    Master the sensual and romantic style of bachata with step-by-step instruction for all levels.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Tuesdays 7:00 PM</li>
+                    <li>• Intermediate: Thursdays 7:30 PM</li>
+                    <li>• Advanced: Saturdays 6:00 PM</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">Swing</h3>
+                <p class="text-gray-300 mb-4">
+                    Swing into action with energetic East Coast Swing and Lindy Hop classes for dancers of all abilities.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Wednesdays 6:00 PM</li>
+                    <li>• Intermediate: Fridays 7:00 PM</li>
+                    <li>• Advanced: Sundays 5:00 PM</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">Tango</h3>
+                <p class="text-gray-300 mb-4">
+                    Explore the elegant and dramatic Argentine tango with focus on connection and musicality.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Thursdays 6:30 PM</li>
+                    <li>• Intermediate: Saturdays 7:00 PM</li>
+                    <li>• Advanced: Sundays 6:30 PM</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">Ballroom</h3>
+                <p class="text-gray-300 mb-4">
+                    Learn classic ballroom dances including Waltz, Foxtrot, and Quickstep in a refined setting.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Tuesdays 6:00 PM</li>
+                    <li>• Intermediate: Fridays 6:00 PM</li>
+                    <li>• Advanced: Saturdays 8:00 PM</li>
+                </ul>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border border-gray-800">
+                <h3 class="text-xl font-semibold mb-3 text-primary">West Coast Swing</h3>
+                <p class="text-gray-300 mb-4">
+                    Discover the smooth, versatile style of West Coast Swing that works with any music genre.
+                </p>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li>• Beginner: Mondays 6:00 PM</li>
+                    <li>• Intermediate: Wednesdays 8:00 PM</li>
+                    <li>• Advanced: Sundays 7:30 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-8">
+            <p class="text-lg mb-4">
+                <strong class="text-primary">Class Pricing:</strong>
+            </p>
+            <ul class="text-gray-300 space-y-2 ml-6">
+                <li>• Drop-in: $20 per class</li>
+                <li>• 5-Class Pass: $85 (save $15)</li>
+                <li>• Monthly Unlimited: $150</li>
+                <li>• Student/Senior Discount: 20% off all packages</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="mb-16">
+        <h2 class="mb-8">Upcoming Events</h2>
+        <div class="space-y-6">
+            <div class="p-6 rounded-lg bg-gray-900/50 border-l-4 border-primary">
+                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-3">
+                    <h3 class="text-xl font-semibold text-primary">Friday Social Dance Night</h3>
+                    <span class="text-sm text-gray-400 mt-2 sm:mt-0">Every Friday • 9:00 PM - 1:00 AM</span>
+                </div>
+                <p class="text-gray-300 mb-2">
+                    Join us for our weekly social dance party featuring live DJs, multiple dance floors, and a welcoming atmosphere for dancers of all levels.
+                </p>
+                <p class="text-sm text-gray-400">Admission: $15 ($10 for students)</p>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border-l-4 border-primary">
+                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-3">
+                    <h3 class="text-xl font-semibold text-primary">Salsa Night Spectacular</h3>
+                    <span class="text-sm text-gray-400 mt-2 sm:mt-0">March 15 • 8:00 PM - 12:00 AM</span>
+                </div>
+                <p class="text-gray-300 mb-2">
+                    An evening dedicated to salsa with live band performances, professional dance showcases, and special workshops.
+                </p>
+                <p class="text-sm text-gray-400">Admission: $25 (includes one complimentary drink)</p>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border-l-4 border-primary">
+                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-3">
+                    <h3 class="text-xl font-semibold text-primary">Spring Dance Workshop Series</h3>
+                    <span class="text-sm text-gray-400 mt-2 sm:mt-0">April 5-7 • Various Times</span>
+                </div>
+                <p class="text-gray-300 mb-2">
+                    Three-day intensive workshops with internationally renowned instructors covering multiple dance styles and techniques.
+                </p>
+                <p class="text-sm text-gray-400">Registration: $180 (early bird $150 until March 20)</p>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border-l-4 border-primary">
+                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-3">
+                    <h3 class="text-xl font-semibold text-primary">Beginner's Welcome Social</h3>
+                    <span class="text-sm text-gray-400 mt-2 sm:mt-0">Last Saturday of Month • 7:00 PM - 10:00 PM</span>
+                </div>
+                <p class="text-gray-300 mb-2">
+                    A friendly, low-pressure social designed specifically for new dancers. Includes a review lesson and guided practice.
+                </p>
+                <p class="text-sm text-gray-400">Admission: Free for first-time guests, $10 for members</p>
+            </div>
+
+            <div class="p-6 rounded-lg bg-gray-900/50 border-l-4 border-primary">
+                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-3">
+                    <h3 class="text-xl font-semibold text-primary">Annual Dance Showcase</h3>
+                    <span class="text-sm text-gray-400 mt-2 sm:mt-0">June 22 • 6:00 PM - 10:00 PM</span>
+                </div>
+                <p class="text-gray-300 mb-2">
+                    Our biggest event of the year featuring performances from all our classes, guest artists, and an after-party celebration.
+                </p>
+                <p class="text-sm text-gray-400">Tickets: $30 (VIP seating $50)</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-16">
+        <h2 class="mb-6">Join Our Community</h2>
+        <div class="p-8 rounded-lg bg-gray-900/50 border border-gray-800">
+            <p class="text-lg text-gray-300 mb-6">
+                Ready to start your dance journey? Contact us to learn more about our classes, events, and membership options.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="mailto:info@socialdanceclub.com" class="btn btn-lg">Email Us</a>
+                <a href="tel:+1234567890" class="btn btn-lg">Call: (123) 456-7890</a>
+            </div>
+            <div class="mt-6 text-gray-400">
+                <p><strong>Location:</strong> 123 Dance Avenue, Studio City, CA 12345</p>
+                <p class="mt-2"><strong>Hours:</strong> Monday-Friday 6:00 PM - 10:00 PM, Saturday-Sunday 5:00 PM - 11:00 PM</p>
+            </div>
+        </div>
+    </section>
 </Layout>
